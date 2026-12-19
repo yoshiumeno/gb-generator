@@ -1,0 +1,54 @@
+Software License Agreement
+
+1. Permitted Use
+
+Permission is granted, free of charge, to use this software in source or binary form for the following purposes:
+
+- Academic research
+- Education and personal learning
+- Internal industrial research and development
+- In-house technical training
+
+No registration or prior permission is required for these purposes.
+
+2. Modification
+
+Users may modify the software for their own use or for internal use within their organization, provided that such use is consistent with the permitted purposes specified above.
+
+3. Redistribution
+
+Redistribution of the software, in its original or modified form, requires prior written permission from the copyright holder(s), except for non-commercial distribution within educational institutions for teaching and training purposes.
+
+All permitted copies must retain the applicable copyright notices and this license.
+
+4. Commercial Distribution and Services
+
+Resale, incorporation into commercial software products, and use of the software in commercial training services provided to third parties require prior written permission from the copyright holder(s).
+
+The use of the software for internal research and development by commercial organizations is permitted free of charge under Section 1.
+
+5. Educational Materials
+
+Tutorials, exercise materials, lecture slides, and other accompanying educational materials are not covered by this software license. They are subject to separate terms of use.
+
+6. Third-Party Components
+
+Third-party libraries, software components, and interatomic potential data remain subject to their respective licenses and terms of use. Nothing in this license supersedes or modifies those terms.
+
+7. Acknowledgment and Citation
+
+Users are encouraged to acknowledge or cite the software in academic publications, technical reports, and presentations.
+
+8. Disclaimer of Warranty and Liability
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDERS AND CONTRIBUTORS SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Users are responsible for verifying the accuracy, validity, and suitability of their simulation results.
+
+9. Other Uses
+
+For uses not explicitly permitted under this license, please contact the developer to obtain permission.
+
+All rights not expressly granted herein are reserved.
